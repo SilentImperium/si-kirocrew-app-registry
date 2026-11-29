@@ -12,9 +12,9 @@
     "branch": "main"
   },
   {
-    "name": "si-switch-backend",
-    "gitUrl": "https://github.com/SilentImperium/si-switch-backend",
-    "repo": "https://github.com/SilentImperium/si-switch-backend",
+    "name": "si-crewapp-switch-backend",
+    "gitUrl": "https://github.com/SilentImperium/si-crewapp-switch-backend",
+    "repo": "https://github.com/SilentImperium/si-crewapp-switch-backend",
     "branch": "main"
   },
   {
