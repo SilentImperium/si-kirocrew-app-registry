@@ -16,5 +16,11 @@
     "gitUrl": "https://github.com/SilentImperium/si-switch-backend",
     "repo": "https://github.com/SilentImperium/si-switch-backend",
     "branch": "main"
+  },
+  {
+    "name": "si-crewapp-radar-companion",
+    "gitUrl": "https://github.com/SilentImperium/si-crewapp-radar-companion",
+    "repo": "https://github.com/SilentImperium/si-crewapp-radar-companion",
+    "branch": "main"
   }
 ]
