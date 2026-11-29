@@ -19,6 +19,7 @@
   },
   {
     "name": "si-crewapp-radar-companion",
+    "displayName": "SI Radar Companion",
     "gitUrl": "https://github.com/SilentImperium/si-crewapp-radar-companion",
     "repo": "https://github.com/SilentImperium/si-crewapp-radar-companion",
     "branch": "main"
