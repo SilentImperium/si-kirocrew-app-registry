@@ -23,5 +23,12 @@
     "gitUrl": "https://github.com/SilentImperium/si-crewapp-radar-companion",
     "repo": "https://github.com/SilentImperium/si-crewapp-radar-companion",
     "branch": "main"
+  },
+  {
+    "name": "si-crewapp-beads-manager",
+    "displayName": "SI Beads Manager",
+    "gitUrl": "https://github.com/SilentImperium/si-crewapp-beads-manager",
+    "repo": "https://github.com/SilentImperium/si-crewapp-beads-manager",
+    "branch": "main"
   }
 ]
