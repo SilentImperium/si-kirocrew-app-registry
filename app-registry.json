@@ -10,5 +10,12 @@
     "gitUrl": "https://github.com/SilentImperium/si-crewapp-switch-backend",
     "repo": "https://github.com/SilentImperium/si-crewapp-switch-backend",
     "branch": "main"
+  },
+  {
+    "name": "si-crewapp-workbench",
+    "displayName": "SI Workbench",
+    "gitUrl": "https://github.com/SilentImperium/si-crewapp-workbench",
+    "repo": "https://github.com/SilentImperium/si-crewapp-workbench",
+    "branch": "main"
   }
 ]
