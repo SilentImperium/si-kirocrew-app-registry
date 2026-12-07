@@ -6,29 +6,9 @@
     "branch": "main"
   },
   {
-    "name": "si-crewapp-aidlc",
-    "gitUrl": "https://github.com/SilentImperium/si-crewapp-aidlc",
-    "repo": "https://github.com/SilentImperium/si-crewapp-aidlc",
-    "branch": "main"
-  },
-  {
     "name": "si-crewapp-switch-backend",
     "gitUrl": "https://github.com/SilentImperium/si-crewapp-switch-backend",
     "repo": "https://github.com/SilentImperium/si-crewapp-switch-backend",
-    "branch": "main"
-  },
-  {
-    "name": "si-crewapp-radar-companion",
-    "displayName": "SI Radar Companion",
-    "gitUrl": "https://github.com/SilentImperium/si-crewapp-radar-companion",
-    "repo": "https://github.com/SilentImperium/si-crewapp-radar-companion",
-    "branch": "main"
-  },
-  {
-    "name": "si-crewapp-beads-manager",
-    "displayName": "SI Beads Manager",
-    "gitUrl": "https://github.com/SilentImperium/si-crewapp-beads-manager",
-    "repo": "https://github.com/SilentImperium/si-crewapp-beads-manager",
     "branch": "main"
   }
 ]
